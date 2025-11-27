@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lume - Modern Store</title>
+    <link rel="stylesheet" href="ar.css">
+    <script src="ar.js" defer></script>
+</head>
+<body></body>
+    <header>
+        <nav>
+            <div class="logo">ComotZ</div>
+            <ul class="nav-links">
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" onclick="showPage('shop')">Shop</a></li>
+                <li><a href="keranjang.html" class="active">Cart</a></li>
+            </ul>
+            <a href="keranjang.html" class="cart-icon">
+    🛍️
+    <span class="cart-count" id="cartCount">0</span>
+</a>
+        </nav>
+    </header>
+
+    <div id="homePage" class="page-content active">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Timeless Elegance</h1>
+                <p>Koleksi produk premium dengan sentuhan modern minimalis</p>
+                <a href="#" class="btn" onclick="showPage('shop')">Jelajahi Koleksi</a>
+            </div>
+        </section>
+
+        <div class="container">
+            <h2 class="section-title">Produk Populer</h2>
+            <div id="featuredProducts" class="product-grid"></div>
+
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>Kualitas Premium</h3>
+                    <p>Produk pilihan dengan kualitas terjamin dan garansi resmi</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Pengiriman Cepat</h3>
+                    <p>Gratis ongkir ke seluruh Indonesia untuk pembelian tertentu</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3>Harga Terbaik</h3>
+                    <p>Dapatkan harga spesial dan promo menarik setiap bulannya</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="shopPage" class="page-content">
+        <div class="container">
+            <h2 class="section-title">Semua Produk</h2>
+            
+            <div class="categories-filter" id="categoriesFilter"></div>
+            
+            <div id="allProducts" class="product-grid"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 ComotZ. Crafted with passion.</p>
+    </footer>
+
+</body>
+</html>
